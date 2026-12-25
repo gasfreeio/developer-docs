@@ -132,7 +132,7 @@ Field description:
 - receiver: recipient address of the transfer
 - value: amount of the transfer, like 90 USDT equals 90 \* 10^6
 - maxFee: maximum fee limit (transfer fee \+ activation fee), the smallest unit; for example, 20 USDT equals 20 \* 10^6
-- deadline: expiration timestamp of the transfer, the unit is seconds; for example, Date.now() / 1000
+- deadline: expiration timestamp of the transfer, the unit is seconds; for example, Math.floor(Date.now() / 1000)
 - version: version of the signature, the current version is 1
 - nonce: nonce value of the transfer authorization; for example, 0
 
